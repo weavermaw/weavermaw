@@ -1,16 +1,18 @@
-## Hi there 👋
+##Matthew (Matt) Weaver
+Contact
+weavermaw@gmail.com
+(360) 912-3063 (text first and wait for reply)
 
-<!--
-**weavermaw/weavermaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Biography
+As a child, I used to watch my dad repair home electronics and arcade machines. This led me down the path of desiring to learn how things work, and sparked my interest in electronics and technology. I've watched on the sidelines my whole life how quickly technology changes.
 
-Here are some ideas to get you started:
+In 2009, I began my journey into Web Development, learning HTML, PHP, JSON, CSS, Javascript, and query scripting languages. I've spent much of my spare time since then gathering knowledge and skills. I'm not big on showing off.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently enrolled through MyComputerCareer (MYCC) in CompTIA Security Fundamentals+ (ITSAF+) Courses.
+
+I've been putting off my dreams of working in the IT industry for too long, and now I'm making the time and effort to push forward. I don't give up easily, and I'll keep making an effort no matter what.
+
+Links
+ GithubLinks to an external site.
+ LinkedInLinks to an external site.
+ XLinks to an external site.
