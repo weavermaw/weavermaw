@@ -4,9 +4,7 @@
 
 <img src="https://github.com/weavermaw.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
 
-# Hi there, I'm Matthew (Matt) Weaver
-
-**Matthew (Matt) Weaver**
+**Matthew Weaver**
 
 *IT Professional*
 
