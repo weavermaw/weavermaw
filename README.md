@@ -18,7 +18,17 @@
 
 ## Professional Summary
 
-Aspiring IT professional, excited about all things related to technology.
+Aspiring IT professional, excited about all things related to technology.<br />
+
+Learned to love electronics and technology at a young age due to father's influence. <br />
+
+2009: Began IT journey with Web Development, learning HTML, PHP, JSON, CSS, Javascript, and query scripting languages.  <br />
+
+2016: Graduated Peninsula Community College with Web Development - Associates of Applied Science Transfer (AAS-T) Degree.<br />
+
+MyComputerCareer (MYCC) in CompTIA Security Fundamentals+ (ITSAF+) Courses. (December 2026 - July 2027)<br />
+
+Does not give up easily and has a thirst for learning; quickly adapts to rapidly changing environments.
 
 ---
 
