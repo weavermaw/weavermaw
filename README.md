@@ -13,6 +13,5 @@ I'm currently enrolled through MyComputerCareer (MYCC) in CompTIA Security Funda
 I've been putting off my dreams of working in the IT industry for too long, and now I'm making the time and effort to push forward. I don't give up easily, and I'll keep making an effort no matter what.
 
 Links
- GithubLinks to an external site.
- LinkedInLinks to an external site.
- XLinks to an external site.
+ [LinkedIn Profile](https://www.linkedin.com/in/matthew-weaver-2a46433a/)
+ [X Profile](https://x.com/MatthewAWeaver)
