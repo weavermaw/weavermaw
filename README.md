@@ -22,7 +22,7 @@ Learned to love electronics and technology at a young age due to father's influe
 
 2009: Began learning web-based scripting languages. *HTML, PHP, CSS/CSS3, Javascript, SQL, JQuery, JSON, and Python.*
 
-2016 Graduate: Peninsula Community College - Web Development AAS-T.
+2016 Graduate: Peninsula Community College - Web Development & E-Commerce  Associates of Applied Science - Transfer Degree (AAS-T).
 
 Enrolled: MyComputerCareer - CompTIA Security Fundamentals+ (ITSAF+): December 2026 - July 2027.
 
